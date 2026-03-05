@@ -1,0 +1,27 @@
+[
+  {
+    "id": "gestao-ia",
+    "title": "Sistema de Gestão IA",
+    "description": "Plataforma para automatizar processos de negócios usando modelos de IA para análise, previsão e recomendações em tempo real.",
+    "tag": "IA & Automação",
+    "githubUrl": "https://github.com/seu-usuario/sistema-gestao-ia",
+    "techs": ["PHP", "Laravel", "MySQL", "IA"]
+  },
+  {
+    "id": "ecommerce-moderno",
+    "title": "E-commerce Moderno",
+    "description": "Loja virtual com foco em performance, experiência do usuário e recomendações inteligentes baseadas no comportamento de navegação.",
+    "tag": "E-commerce",
+    "githubUrl": "https://github.com/seu-usuario/ecommerce-moderno",
+    "techs": ["React", "Next.js", "Tailwind", "Stripe"]
+  },
+  {
+    "id": "app-financas",
+    "title": "App de Finanças Pessoais",
+    "description": "Aplicativo para organização financeira com dashboards claros, metas e insights gerados por IA para ajudar em decisões do dia a dia.",
+    "tag": "Finanças",
+    "githubUrl": "https://github.com/seu-usuario/app-financas",
+    "techs": ["Java", "Kotlin", "Android", "Charts"]
+  }
+]
+
